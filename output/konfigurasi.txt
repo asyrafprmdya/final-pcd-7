@@ -1,0 +1,11 @@
+DATASET      : alenken/low-light-image-enhancement-datasets
+SEED         : 42
+TRAIN_RATIO  : 0.8
+MAX_IMAGES   : None
+Jumlah train : 689
+Jumlah test  : 100
+Rentang gamma: 0.1 sampai 0.6
+Gamma terbaik: 0.2
+OpenCV       : 5.0.0
+NumPy        : 2.2.6
+Pandas       : 2.3.3

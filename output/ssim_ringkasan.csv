@@ -1,0 +1,7 @@
+Skema,SSIM Mean,SSIM Std
+Bilateral-HSV,0.5444,0.1147
+Spasial-HSV (Median),0.5093,0.0918
+Spasial-HSV (Gaussian),0.4882,0.0973
+Baseline CLAHE,0.4767,0.1592
+HSV (Kontrol),0.417,0.1053
+Tanpa Enhancement,0.196,0.1103

@@ -1,0 +1,7 @@
+Rank,Skema,MSE Mean,MSE Std,MSE Ternormalisasi (%),PSNR Mean (dB),PSNR Std,Waktu (ms/citra),Lebih baik dari Tanpa Enhancement (%),Lebih baik dari HSV (%),Selisih PSNR vs HSV (dB),p-value vs HSV
+1,Spasial-HSV (Gaussian),1716.81,833.73,2.64,16.27,2.09,6.41,98.0,70.0,0.25,<0.001
+2,Spasial-HSV (Median),1734.09,846.65,2.67,16.23,2.11,6.58,98.0,60.0,0.21,<0.001
+3,Bilateral-HSV,1761.19,905.05,2.71,16.21,2.18,34.3,97.0,50.0,0.19,0.048
+4,HSV (Kontrol),1786.82,792.26,2.75,16.02,1.93,6.11,98.0,,,-
+5,Baseline CLAHE,4721.66,3038.35,7.26,12.3,2.94,3.3,100.0,21.0,-3.72,<0.001
+6,Tanpa Enhancement,7633.6,3474.84,11.74,9.72,1.9,,,,,-
